@@ -9,26 +9,26 @@
 
 ---
 
-## 🇧🇷 Sobre mim
+## Sobre mim
 
 Olá! Sou **Diviscript**. Tenho interesse em tecnologia em geral e gosto de explorar como as coisas funcionam — desde programação e desenvolvimento de sistemas até infraestrutura, automação e cibersegurança.
 
 Uso este GitHub para registrar minha evolução, experimentar ideias e desenvolver projetos. Estou em constante aprendizado e valorizo soluções úteis, bem estruturadas e feitas com atenção aos detalhes.
 
-**Áreas que me interessam**
+**Áreas de interesse**
 - Desenvolvimento de software e ferramentas
 - Python e programação
 - Sistemas, servidores e infraestrutura
 - Automação e produtividade
 - Cibersegurança e tecnologia
 
-## 🇺🇸 About me
+## About me
 
 Hi! I'm **Diviscript**. I'm interested in technology in general and enjoy exploring how things work — from programming and software development to infrastructure, automation, and cybersecurity.
 
 I use this GitHub to document my progress, experiment with ideas, and build projects. I'm continuously learning and value useful, well-structured solutions built with attention to detail.
 
-**Areas I'm interested in**
+**Areas of interest**
 - Software and tool development
 - Python and programming
 - Systems, servers, and infrastructure
@@ -37,9 +37,9 @@ I use this GitHub to document my progress, experiment with ideas, and build proj
 
 ---
 
-## 🛠️ Technologies & tools
+## Tecnologias e ferramentas | Technologies & tools
 
-Currently exploring and working with:
+Atualmente explorando e trabalhando com | Currently exploring and working with:
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
@@ -51,41 +51,41 @@ Currently exploring and working with:
 
 ---
 
-## 📌 Selected projects
+## Projetos selecionados | Selected projects
 
 ### [DaviPanel](https://github.com/Diviscript/DaviPanel)
-A server management panel inspired by CasaOS, with a dashboard, file manager, web terminal, code editor, app marketplace, plugin system, reverse proxy, and real-time monitoring.
 
-**Stack:** Python, FastAPI, Bootstrap 5, JavaScript, WebSockets.  
-**Status:** In development.
+Painel web de gerenciamento de servidores inspirado no CasaOS, com dashboard, gerenciador de arquivos, terminal web, editor de código, catálogo de aplicativos, sistema de plugins, proxy reverso e monitoramento em tempo real.
+
+A web-based server management panel inspired by CasaOS, bringing server tools together in one interface.
+
+**Tecnologias | Stack:** Python, FastAPI, Bootstrap 5, JavaScript, WebSockets.  
+**Status:** Em desenvolvimento | In development.
 
 ### [π Computation Mobile](https://github.com/Diviscript/pi-computation-mobile)
-A Python project for high-precision computation of π on Android through Termux, with checkpoints, performance monitoring, and SHA-256 verification.
 
-**Stack:** Python, mpmath, Termux.
+Projeto experimental para calcular π com alta precisão em dispositivos Android usando Python e Termux. Inclui checkpoints, monitoramento de desempenho e verificação SHA-256.
+
+An experimental project for high-precision computation of π on Android using Python and Termux.
+
+**Tecnologias | Stack:** Python, mpmath, Termux.  
+**Status:** Experimental.
 
 ### [Projeto Termux](https://github.com/Diviscript/Projeto-termux)
+
+Configuração personalizável do Termux com ZSH, Oh My Zsh, Powerlevel10k e melhorias para o ambiente de terminal.
+
 A customizable Termux setup featuring ZSH, Oh My Zsh, Powerlevel10k, and additional shell enhancements.
 
-**Stack:** Termux, ZSH, shell scripting.
+**Tecnologias | Stack:** Termux, ZSH, shell scripting.
 
 ---
 
-## 📊 GitHub statistics
+## Contato | Connect
 
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Diviscript&show_icons=true&hide_border=true&bg_color=1F2937&title_color=60A5FA&text_color=E5E7EB&icon_color=60A5FA&include_all_commits=true" alt="GitHub account statistics" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Diviscript&layout=compact&hide_border=true&bg_color=1F2937&title_color=60A5FA&text_color=E5E7EB" alt="Most used programming languages" />
-</p>
+Se você também se interessa por tecnologia, desenvolvimento de software, infraestrutura ou cibersegurança, fique à vontade para explorar meus repositórios e entrar em contato.
 
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Diviscript&bg_color=1F2937&color=E5E7EB&line=60A5FA&point=93C5FD&area=true&hide_border=true" alt="GitHub contribution activity graph" />
-</p>
+If you're interested in technology, software development, infrastructure, or cybersecurity, feel free to explore my repositories and connect.
 
----
-
-## 🤝 Connect
-
-If you're interested in technology, software, infrastructure, or cybersecurity, feel free to explore my repositories and connect.
-
-**Building, testing, learning — one project at a time.**
+**Construindo, testando e aprendendo — um projeto de cada vez.**  
+*Building, testing, and learning — one project at a time.*
