@@ -71,12 +71,16 @@ A customizable Termux setup featuring ZSH, Oh My Zsh, Powerlevel10k, and additio
 
 ---
 
-## 📈 What you'll find here
+## 📊 GitHub statistics
 
-- Personal and experimental projects
-- Tools and automation ideas
-- Learning progress and technical explorations
-- Projects that evolve through testing and iteration
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Diviscript&show_icons=true&hide_border=true&bg_color=1F2937&title_color=60A5FA&text_color=E5E7EB&icon_color=60A5FA&include_all_commits=true" alt="GitHub account statistics" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Diviscript&layout=compact&hide_border=true&bg_color=1F2937&title_color=60A5FA&text_color=E5E7EB" alt="Most used programming languages" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Diviscript&bg_color=1F2937&color=E5E7EB&line=60A5FA&point=93C5FD&area=true&hide_border=true" alt="GitHub contribution activity graph" />
+</p>
 
 ---
 
