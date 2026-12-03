@@ -51,41 +51,11 @@ Atualmente explorando e trabalhando com | Currently exploring and working with:
 
 ---
 
-## Projetos selecionados | Selected projects
-
-### [DaviPanel](https://github.com/Diviscript/DaviPanel)
-
-Painel web de gerenciamento de servidores inspirado no CasaOS, com dashboard, gerenciador de arquivos, terminal web, editor de código, catálogo de aplicativos, sistema de plugins, proxy reverso e monitoramento em tempo real.
-
-A web-based server management panel inspired by CasaOS, bringing server tools together in one interface.
-
-**Tecnologias | Stack:** Python, FastAPI, Bootstrap 5, JavaScript, WebSockets.  
-**Status:** Em desenvolvimento | In development.
-
-### [π Computation Mobile](https://github.com/Diviscript/pi-computation-mobile)
-
-Projeto experimental para calcular π com alta precisão em dispositivos Android usando Python e Termux. Inclui checkpoints, monitoramento de desempenho e verificação SHA-256.
-
-An experimental project for high-precision computation of π on Android using Python and Termux.
-
-**Tecnologias | Stack:** Python, mpmath, Termux.  
-**Status:** Experimental.
-
-### [Projeto Termux](https://github.com/Diviscript/Projeto-termux)
-
-Configuração personalizável do Termux com ZSH, Oh My Zsh, Powerlevel10k e melhorias para o ambiente de terminal.
-
-A customizable Termux setup featuring ZSH, Oh My Zsh, Powerlevel10k, and additional shell enhancements.
-
-**Tecnologias | Stack:** Termux, ZSH, shell scripting.
-
----
-
 ## Contato | Connect
 
-Se você também se interessa por tecnologia, desenvolvimento de software, infraestrutura ou cibersegurança, fique à vontade para explorar meus repositórios e entrar em contato.
+Se você também se interessa por tecnologia, desenvolvimento de software, infraestrutura ou cibersegurança, fique à vontade para entrar em contato.
 
-If you're interested in technology, software development, infrastructure, or cybersecurity, feel free to explore my repositories and connect.
+If you're interested in technology, software development, infrastructure, or cybersecurity, feel free to connect.
 
 **Construindo, testando e aprendendo — um projeto de cada vez.**  
 *Building, testing, and learning — one project at a time.*
